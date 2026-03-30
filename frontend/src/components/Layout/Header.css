@@ -1,0 +1,60 @@
+.header {
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+}
+.header__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e91e63;
+}
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.header__link {
+  font-weight: 500;
+}
+.header__link:hover, .header__link.active {
+  color: #e91e63;
+}
+.header__user {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 1rem;
+  border-left: 1px solid #eee;
+}
+.header__logout {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+.header__logout:hover {
+  opacity: 0.9;
+}
+.header__logout:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.header__logout {
+  color: #d32f2f;
+  border: 1px solid #d32f2f;
+  padding: 0.25rem 0.5rem;
+}
+.header__logout:hover {
+  background-color: #d32f2f;
+  color: #ffffff;
+}/*# sourceMappingURL=Header.css.map */

@@ -1,0 +1,45 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int       @id @default(autoincrement())
+  prenom    String
+  email     String    @unique
+  password  String
+  createdAt DateTime  @default(now())
+  fabrics   Fabric[]
+  patterns  Pattern[]
+}
+
+model Fabric {
+  id        Int      @id @default(autoincrement())
+  nom       String
+  matiere   String?
+  length_cm Int
+  laize     Int      @default(140)
+  notes     String?
+  createdAt DateTime @default(now())
+  userId    Int
+  patternId Int?
+  pattern   Pattern? @relation(fields: [patternId], references: [id])
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Pattern {
+  id              Int      @id @default(autoincrement())
+  nom             String
+  tags            String?
+  format_pdf      Boolean  @default(false)
+  format_pochette Boolean  @default(false)
+  notes           String?
+  createdAt       DateTime @default(now())
+  userId          Int
+  fabrics         Fabric[]
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

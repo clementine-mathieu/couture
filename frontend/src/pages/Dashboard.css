@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;700&display=swap");
+.dashboard-page {
+  background-color: #FAF7F2;
+  font-family: "Lato", sans-serif;
+  min-height: 100vh;
+  padding-bottom: 6rem;
+  color: #1f2937;
+}
+.dashboard-page header {
+  padding: 2.5rem 1.5rem 1.5rem;
+  text-align: center;
+}
+.dashboard-page header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #C18C8C;
+  letter-spacing: 0.025em;
+  margin: 0;
+}
+.dashboard-page main {
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.dashboard-page .stats-section .grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.dashboard-page .stat-card {
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  cursor: pointer;
+  text-decoration: none;
+}
+.dashboard-page .stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+.dashboard-page .stat-card .icon-container {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.dashboard-page .stat-card .icon-container.fabric {
+  background-color: #DAE8EE;
+}
+.dashboard-page .stat-card .icon-container.pattern {
+  background-color: #FADADD;
+}
+.dashboard-page .stat-card .icon-container svg {
+  width: 60%;
+  height: 60%;
+  mix-blend-mode: multiply;
+  color: rgba(0, 0, 0, 0.5);
+}
+.dashboard-page .stat-card h2 {
+  font-family: "Playfair Display", serif;
+  color: #1f2937;
+  font-size: 1.875rem;
+  margin: 0;
+  line-height: 1.2;
+}
+.dashboard-page .stat-card .stats-info p:first-child {
+  font-weight: 700;
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin: 0;
+}
+.dashboard-page .stat-card .stats-info p:last-child {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin: 0.25rem 0 0 0;
+}
+.dashboard-page .inspiration-section .section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+.dashboard-page .inspiration-section .section-header h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+}
+.dashboard-page .inspiration-section .section-header .btn-more {
+  background-color: #E0E0E0;
+  color: #1f2937;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.375rem 1rem;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.dashboard-page .inspiration-section .section-header .btn-more:hover {
+  background-color: rgb(198.5, 198.5, 198.5);
+}
+.dashboard-page .inspiration-section .horizontal-scroller {
+  display: flex;
+  overflow-x: auto;
+  padding: 0.5rem 0 1rem;
+  scroll-snap-type: x mandatory;
+  gap: 1rem;
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+.dashboard-page .inspiration-section .horizontal-scroller::-webkit-scrollbar {
+  display: none;
+}
+.dashboard-page .inspiration-section .horizontal-scroller .inspiration-item {
+  min-width: 140px;
+  width: 140px;
+  flex-shrink: 0;
+  scroll-snap-align: center;
+  cursor: pointer;
+}
+.dashboard-page .inspiration-section .horizontal-scroller .inspiration-item .image-container {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.dashboard-page .inspiration-section .horizontal-scroller .inspiration-item .image-container img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.dashboard-page .inspiration-section .horizontal-scroller .inspiration-item .image-container:hover img {
+  transform: scale(1.05);
+}
+.dashboard-page .inspiration-section .horizontal-scroller .inspiration-item p {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1f2937;
+  line-height: 1.2;
+  font-family: "Playfair Display", serif;
+  margin: 0;
+  text-align: left;
+}/*# sourceMappingURL=Dashboard.css.map */

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tableau de Bord Couture</title>
+<!-- Tailwind CSS v3 with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Playfair Display (Serif) and Lato (Sans-serif) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Font Awesome for Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'cream-bg': '#FAF5F0',
+            'dusty-rose': '#C48E83',
+            'soft-blue': '#D8E8E8',
+            'soft-pink': '#F2DBD8',
+            'soft-grey-btn': '#E5E0DC',
+            'dark-grey': '#4A4A4A',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Lato"', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles for specific layout needs -->
+<style data-purpose="scrollbar-hide">
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    /* Hide scrollbar for IE, Edge and Firefox */
+    .no-scrollbar {
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-cream-bg font-sans text-dark-grey antialiased min-h-screen pb-24">
+<!-- BEGIN: MainHeader -->
+<!-- Header section containing the main app title in elegant typography -->
+<header class="pt-8 pb-6 px-6 text-center" data-purpose="app-header">
+<h1 class="font-serif text-3xl md:text-4xl font-normal text-[#C48E83] leading-tight">Tableau de Bord Couture</h1>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: MainContent -->
+<main class="px-6 space-y-8">
+<!-- BEGIN: SummaryStats -->
+<!-- Two-column grid for Tissu and Patrons summary cards -->
+<section class="grid grid-cols-2 gap-5" data-purpose="summary-cards">
+<!-- Card 1: Fabric Stats -->
+<article class="bg-white rounded-[20px] shadow-md p-6 flex flex-col items-center text-center transform transition active:scale-95 duration-200 aspect-[4/5] justify-center">
+<div class="w-20 h-20 rounded-full bg-[#D8E8E8] flex items-center justify-center mb-4">
+<img alt="Icone Tissu" class="w-full h-full object-contain p-4 mix-blend-multiply opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAReGWlbfUrVAP3wDheOQzP-pBGmllozaoUiNeH93dUhNqWN-5LcSYxILIyzRncUmUkmUW79OAwTycdP5XtQ8JcFk8Tlg66rl2iNWTCypOb0-touhWopVhucO1IRDhTqYSiOsQDcR9SvHrIYlKtf7OdSyxC-NlEmkzDsPV3alPCtAKAkqiaw2s-Cnb2bIQqBJPFgwMowfIMRMyBP4ZdwqtNVlZVQS-mv7wgZZv7n3Xg4FlxapKjUCymS5Bs4jfOsHGugfSp8BKBTzU"/>
+</div>
+<h2 class="font-serif text-2xl font-normal mb-1 text-dark-grey">Tissu</h2>
+<p class="text-sm font-medium text-dark-grey">Total: 54 mètres</p>
+<p class="text-xs text-gray-400 mt-1">32 pièces</p>
+</article>
+<!-- Card 2: Pattern Stats -->
+<article class="bg-white rounded-[20px] shadow-md p-6 flex flex-col items-center text-center transform transition active:scale-95 duration-200 aspect-[4/5] justify-center">
+<div class="w-20 h-20 rounded-full bg-[#F2DBD8] flex items-center justify-center mb-4">
+<img alt="Icone Patrons" class="w-full h-full object-contain p-4 mix-blend-multiply opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7kGStgE2ajNe12Irg23lxRMsBBWrx91P7cOpFh_Q7mdxBfp75yCzRurHlhJMbKmyD9JbsvXtDpW8g9lDSe8G88D_9vGZ637fnkFn5MU-aNGPmo8cFktB1K_3HKbIni9jGc-3rXQQT1d3-i0Qr98oro0jQOBSogmKM-vggPoHyThz7HFWAADnULIfMrw9mzxMLMXcCiSXFlQI6RH9j1au0oEmijvGlGgvauAYirA44jqMbDRsivlFmSYKrMJa7zVHpPjUA23boG-8"/>
+</div>
+<h2 class="font-serif text-2xl font-normal mb-1 text-dark-grey">Patrons</h2>
+<p class="text-sm font-medium text-dark-grey">12 Patrons</p>
+<p class="text-xs text-gray-400 mt-1">6 en cours</p>
+</article>
+</section>
+<!-- END: SummaryStats -->
+<!-- BEGIN: InspirationSection -->
+<!-- Horizontal scrolling section for recent inspiration images -->
+<section data-purpose="inspiration-feed">
+<!-- Section Header with Title and 'View More' button -->
+<div class="flex justify-between items-end mb-4">
+<h3 class="font-serif text-2xl font-semibold text-dark-grey">Inspiration Récente</h3>
+<button class="bg-[#E0DDD9] px-4 py-2 rounded-[8px] text-xs font-medium text-dark-grey hover:bg-gray-300 transition-colors">
+    Voir plus
+  </button>
+</div>
+<!-- Horizontal Scroll List -->
+<div class="flex overflow-x-auto space-x-4 no-scrollbar pb-4 -mx-6 px-6 snap-x">
+<!-- Item 1 -->
+<div class="flex-none w-32 snap-center">
+<div class="w-full aspect-[3/4] rounded-lg overflow-hidden mb-2 relative bg-gray-100 shadow-sm">
+<img alt="Robe d'Été Floral" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI3flmSJ7Z50LnNNA0TeU9DvVkcBeDB2jOY_q0LiEK0BQCNuHyUhEgH_jkHDLsDjMZ09uXiG2mLmybRUxzpwHcMwpgeM0MiYjHzG8OujzyJ7Su9-hBj1gTma1qB5lc6VD7DuhQylvGnlvP3718041XWqpdEPYA-sxFfuSUy_6WSDtvI3RdrQrJa_6y3TrH6DLBX1PFsErJ8cWhw1VvdF0YtWyAHNpf_Zw2Y06aCBi2cot43LV0SYn3ZD6HyQoph1GEOKObGgIFOtQ"/>
+</div>
+<p class="text-sm font-serif text-dark-grey leading-tight truncate">Robe d'Été Floral</p>
+</div>
+<!-- Item 2 -->
+<div class="flex-none w-32 snap-center">
+<div class="w-full aspect-[3/4] rounded-lg overflow-hidden mb-2 relative bg-gray-100 shadow-sm">
+<img alt="Collection Printemps" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTnJ0ZvHaWfQOpxWAu2EwoDQDD6sMCrfCODH7enx4Ci8-2VsQjFsmtbsslobmQaTZ1u90_pb20CBV7gATMduT_JZS55FqMUB0DdHlLqLOFzzkZCT35bMDHiqRtt4UyMvzpOMrngcYdRgKiwS_CUtxFFzDjZdp9SZPhjeq45fSoYdny9Mtc0tQLJWkGPH5B5byPr6RKyy23TeM51O4gYN6IHtFV0fleWFFN5dilc8xUKKsm7SIsekDRCB8s7aJgEmJ0hRKKdmwaKcc"/>
+</div>
+<p class="text-sm font-serif text-dark-grey leading-tight truncate">Collection Printemps</p>
+</div>
+<!-- Item 3 -->
+<div class="flex-none w-32 snap-center">
+<div class="w-full aspect-[3/4] rounded-lg overflow-hidden mb-2 relative bg-gray-100 shadow-sm">
+<img alt="Sewing Printemps" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1_dhfxjVDYO-EVMJVvxtykFTDv5RJtMwI_eng-ToEoY9VaeafJ7xTkqMWkqbvndCFmOTSFGFfuKt0V88oSLQpDerBVcdegJqcb7Jo-tirMrrbEpUcsw5ndEZrKYfahp1eltP8TAMa_bkL6rXv46sxuDllQ2XDlzZiuvP_ibk1zHOcTeK6JcIxRtoGpCeJKkjthY3W9bqBaAMofP5YhaoIFLQbWj_S7M4BhyOZnl5kd_qwM6Xu0cnSourx1FOxEq28mFDz_p3B_N0"/>
+</div>
+<p class="text-sm font-serif text-dark-grey leading-tight truncate">Sewing Printemps</p>
+</div>
+<!-- Item 4 -->
+<div class="flex-none w-32 snap-center">
+<div class="w-full aspect-[3/4] rounded-lg overflow-hidden mb-2 relative bg-gray-100 shadow-sm">
+<img alt="Collection Printemps" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjKX8jD_gnGtzYkK8T0IRtEZ79Y-tE7FG5ll2wdh7ESE7RxJgIe47pBLFoDL2kd29zyDxaKhp2dyfh1dmRXKNxHutLAvl8ofoC9zYkMEvdKOHWCjNE0j5ZAzzpMTDxlpld41V3gsTudnLO104p06OQJP-9xRWDf918an3T-pnev7sZR1-f-qDxSB82FW13Kn4HFfwCcvyh4ocrG7ThMLvmNZzQlzUSX1r22jLnoA2QqklqAsGjAn6Gwk0rHu9WTQncwbwTLT3TKKs"/>
+</div>
+<p class="text-sm font-serif text-dark-grey leading-tight truncate">Collection Printemps</p>
+</div>
+</div>
+</section>
+<!-- END: InspirationSection -->
+</main>
+<!-- END: MainContent -->
+<!-- BEGIN: BottomNav -->
+<!-- Fixed bottom navigation bar with icons -->
+<nav class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-100 pb-safe pt-2 px-6 z-50 shadow-[0_-4px_20px_-5px_rgba(0,0,0,0.05)] shadow-md" data-purpose="bottom-navigation">
+<ul class="flex justify-between items-center h-16 pb-2">
+<!-- Nav Item: Accueil (Active) -->
+<li class="flex-1">
+<a class="flex flex-col items-center justify-center space-y-1 text-[#C48E83] group" href="#">
+<i class="fa-solid fa-home text-xl"></i>
+<span class="text-[10px] font-medium">Accueil</span>
+</a>
+</li>
+<!-- Nav Item: Projets -->
+<li class="flex-1">
+<a class="flex flex-col items-center justify-center space-y-1 text-[#9CA3AF] hover:text-[#C48E83] transition-colors group" href="#">
+<i class="fa-solid fa-book text-xl"></i>
+<span class="text-[10px] font-medium">Projets</span>
+</a>
+</li>
+<!-- Nav Item: Stock -->
+<li class="flex-1">
+<a class="flex flex-col items-center justify-center space-y-1 text-[#9CA3AF] hover:text-[#C48E83] transition-colors group" href="#">
+<i class="fa-solid fa-box text-xl"></i>
+<span class="text-[10px] font-medium">Stock</span>
+</a>
+</li>
+<!-- Nav Item: Profil -->
+<li class="flex-1">
+<a class="flex flex-col items-center justify-center space-y-1 text-[#9CA3AF] hover:text-[#C48E83] transition-colors group" href="#">
+<i class="fa-solid fa-user text-xl"></i>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- END: BottomNav -->
+</body></html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tableau de Bord Couture</title>
+<!-- Load Tailwind CSS v3 with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Configure Tailwind to support custom colors and fonts -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'cream-bg': '#FAF7F2',
+            'terracotta': '#C18C8C',
+            'icon-blue': '#E0F2F1', // Light blue approximation
+            'icon-pink': '#FCE4EC', // Light pink approximation
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Lato"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<!-- Google Fonts: Playfair Display and Lato -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Internal CSS for specific layout tweaks not covered solely by utility classes -->
+<style data-purpose="scrollbar-hiding">
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    /* Hide scrollbar for IE, Edge and Firefox */
+    .no-scrollbar {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+    }
+  </style>
+<style data-purpose="custom-shadows">
+    .soft-shadow {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+    .nav-shadow {
+      box-shadow: 0 -4px 20px -5px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-cream-bg font-sans min-h-screen pb-24 text-gray-700 antialiased selection:bg-terracotta selection:text-white">
+<!-- BEGIN: MainHeader -->
+<header class="pt-10 pb-6 px-6 text-center">
+<!-- Main Title -->
+<h1 class="font-serif text-4xl font-bold text-terracotta tracking-wide text-center" data-purpose="app-title">
+      Tableau de Bord Couture
+    </h1>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: MainContent -->
+<main class="px-6 space-y-8">
+<!-- BEGIN: StatsSection -->
+<section aria-label="Statistiques de couture">
+<div class="grid grid-cols-2 gap-4">
+<!-- Card 1: Fabric Stock -->
+<article class="bg-white rounded-2xl p-6 soft-shadow flex flex-col items-center text-center space-y-3" data-purpose="fabric-stats-card">
+<!-- Icon Container -->
+<div class="w-20 h-20 rounded-full flex items-center justify-center mb-2" style="background-color: #DAE8EE;">
+<img alt="Icône Tissu" class="w-[60%] h-[60%] object-contain rounded-full mix-blend-multiply" src="" style="mix-blend-mode: multiply;"/>
+</div>
+<h2 class="font-serif text-gray-800 text-3xl">Tissu</h2>
+<div class="space-y-0.5">
+<p class="font-bold text-gray-500 text-[15px]">Total: 54 mètres</p>
+<p class="text-xs text-gray-400">32 pièces</p>
+</div>
+</article>
+<!-- Card 2: Patterns -->
+<article class="bg-white rounded-2xl p-6 soft-shadow flex flex-col items-center text-center space-y-3" data-purpose="pattern-stats-card">
+<!-- Icon Container -->
+<div class="w-20 h-20 rounded-full flex items-center justify-center mb-2" style="background-color: #FADADD;">
+<img alt="Icône Patrons" class="w-[60%] h-[60%] object-contain rounded-full mix-blend-multiply" src="" style="mix-blend-mode: multiply;"/>
+</div>
+<h2 class="font-serif text-gray-800 text-3xl">Patrons</h2>
+<div class="space-y-0.5">
+<p class="font-bold text-gray-500 text-[15px]">12 Patrons</p>
+<p class="text-xs text-gray-400">6 en cours</p>
+</div>
+</article>
+</div>
+</section>
+<!-- END: StatsSection -->
+<!-- BEGIN: InspirationSection -->
+<section aria-label="Inspiration Récente">
+<!-- Section Header -->
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-serif text-xl font-bold text-gray-800">Inspiration Récente</h3>
+<button aria-label="Voir plus d'inspiration" class="hover:bg-gray-400 transition-colors text-gray-800 text-xs font-bold py-1.5 px-4 rounded-[20px]" style="background-color: #E0E0E0;">
+          Voir plus
+        </button>
+</div>
+<!-- Horizontal Scroll Container -->
+<!-- -mx-6 allows the scroll to touch the edges of the screen while px-6 keeps the content aligned initially -->
+<div class="flex overflow-x-auto py-2 px-5 no-scrollbar snap-x snap-mandatory -mx-6 md:mx-0 gap-4 overflow-x-auto snap-x snap-mandatory" data-purpose="horizontal-scroller"><!-- Item 1 -->
+<div class="min-w-[140px] w-[140px] flex-shrink-0 snap-center">
+<div class="w-full aspect-[3/4] rounded-xl overflow-hidden mb-2 relative shadow-sm">
+<img alt="Robe d'Été Floral" class="w-full h-full object-cover" src=""/>
+</div>
+<p class="text-sm font-semibold text-gray-800 leading-tight font-serif text-left">Robe d'Été Floral</p>
+</div>
+<!-- Item 2 -->
+<div class="min-w-[140px] w-[140px] flex-shrink-0 snap-center">
+<div class="w-full aspect-[3/4] rounded-xl overflow-hidden mb-2 relative shadow-sm">
+<img alt="Collection Printemps" class="w-full h-full object-cover" src=""/>
+</div>
+<p class="text-sm font-semibold text-gray-800 leading-tight font-serif text-left">Collection Printemps</p>
+</div>
+<!-- Item 3 -->
+<div class="min-w-[140px] w-[140px] flex-shrink-0 snap-center">
+<div class="w-full aspect-[3/4] rounded-xl overflow-hidden mb-2 relative shadow-sm">
+<img alt="Sewing Printemps" class="w-full h-full object-cover" src=""/>
+</div>
+<p class="text-sm font-semibold text-gray-800 leading-tight font-serif text-left">Sewing Printemps</p>
+</div>
+<!-- Item 4 -->
+<div class="min-w-[140px] w-[140px] flex-shrink-0 snap-center">
+<div class="w-full aspect-[3/4] rounded-xl overflow-hidden mb-2 relative shadow-sm">
+<img alt="Collection Printemps" class="w-full h-full object-cover" src=""/>
+</div>
+<p class="text-sm font-semibold text-gray-800 leading-tight font-serif text-left">Collection Printemps</p>
+</div></div>
+</section>
+<!-- END: InspirationSection -->
+</main>
+<!-- END: MainContent -->
+<!-- BEGIN: BottomNavigation -->
+<nav aria-label="Navigation principale" class="fixed bottom-0 left-0 right-0 bg-white nav-shadow rounded-t-3xl z-50 safe-pb fixed bottom-0">
+<div class="flex justify-around items-center h-20 px-2">
+<!-- Home (Active) -->
+<a aria-current="page" class="flex flex-col items-center justify-center w-full h-full space-y-1" href="#" style="color: #A87B7B;">
+<!-- SVG Icon: Home -->
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="text-[10px] font-bold tracking-wide uppercase">Accueil</span>
+</a>
+<!-- Projects -->
+<a class="flex flex-col items-center justify-center w-full h-full space-y-1 text-gray-400 hover:text-gray-600 transition-colors" href="#">
+<!-- SVG Icon: Folder -->
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="text-[10px] font-bold tracking-wide uppercase">Projets</span>
+</a>
+<!-- Stock -->
+<a class="flex flex-col items-center justify-center w-full h-full space-y-1 text-gray-400 hover:text-gray-600 transition-colors" href="#">
+<!-- SVG Icon: Cube/Box -->
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="text-[10px] font-bold tracking-wide uppercase">Stock</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center w-full h-full space-y-1 text-gray-400 hover:text-gray-600 transition-colors" href="#">
+<!-- SVG Icon: User -->
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="text-[10px] font-bold tracking-wide uppercase">Profil</span>
+</a>
+</div>
+</nav>
+<!-- END: BottomNavigation -->
+<!-- JavaScript for iOS Safe Area Support (Minor UX Enhancement) -->
+<script data-purpose="ios-safe-area-padding">
+    // This script ensures the bottom navigation has padding on devices with bottom safe areas (like iPhone X+)
+    // Though often handled by CSS env(), sometimes explicit JS detection helps in web views.
+    document.addEventListener("DOMContentLoaded", function() {
+        // Tailwind class 'pb-24' on body handles general spacing, 
+        // safe-pb class in Nav handles the bar itself if env() is supported by browser CSS.
+    });
+  </script>
+</body></html>
